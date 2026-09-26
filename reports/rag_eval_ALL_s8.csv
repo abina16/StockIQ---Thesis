@@ -1,0 +1,51 @@
+n,kind,question,path,route_ok,retrieval_ok,answer_ok,refusal_ok,grounded,expected,answer,model
+1,record,why is FOODS_3_090 at CA_3 getting that quantity?,record,True,True,True,,1.0,1094,"From the plan summary, FOODS_3_090 at CA_3 is getting 1094 units because it has sold 782.0 units per week rece",llama3.2:3b
+2,record,why is FOODS_3_090 at WI_3 getting that quantity?,record,True,True,True,,1.0,735,"From the plan summary, FOODS_3_090 at WI_3 is getting 735 units because it has sold 578.0 units per week recen",llama3.2:3b
+3,record,why is FOODS_3_586 at TX_2 getting that quantity?,record,True,True,True,,1.0,699,"From the plan summary, FOODS_3_586 at TX_2 is getting 699 units because it has sold 522.0/week recently, raisi",llama3.2:3b
+4,record,why is FOODS_1_001 at CA_1 getting that quantity?,record,True,True,True,,1.0,15,"From the plan summary, FOODS_1_001 at CA_1 is getting 15 units because it has sold 8.0/week recently, which lo",llama3.2:3b
+5,record,why is FOODS_1_001 at CA_2 getting that quantity?,record,True,True,True,,1.0,8,"From the plan summary, FOODS_1_001 at CA_2 is getting 8 units because it has sold 3.0/week recently, which low",llama3.2:3b
+6,record,why is FOODS_1_001 at CA_3 getting that quantity?,record,True,True,True,,1.0,15,"From the plan summary, FOODS_1_001 at CA_3 is getting 15 units because it has sold 3.0/week recently, which lo",llama3.2:3b
+7,record,how many units of FOODS_3_090 at CA_3?,record,True,True,True,,1.0,1094,"From the plan summary, the recommended stock is 1094 units.",llama3.2:3b
+8,aggregate,how many recommendations are in the plan?,structured,True,,True,,1.0,"30,490","The plan contains 30,490 recommendations.",llama3.2:3b
+9,aggregate,what is the total value of the plan?,structured,True,,True,,1.0,"1,751,504","The total value of the plan is $1,751,504, as stated in the plan summary.",llama3.2:3b
+10,aggregate,how many lines did not cover the week?,structured,True,,False,,1.0,"1,596",The plan does not contain that information.,llama3.2:3b
+11,aggregate,which stores are at risk of running out this week?,structured,True,,False,,1.0,CA_3,"From the plan summary, WI_3 is at risk of running out this week, with 123 lines_short.",llama3.2:3b
+12,aggregate,top 5 lines by value,structured,True,,True,,1.0,HOBBIES_1_354,"The top 5 lines by value are:  1. HOBBIES_1_354  TX_3 1913        239.93  22.98 5,513.64 2. HOBBIES_1_158  TX_",llama3.2:3b
+13,aggregate,which category sells the most?,structured,True,,False,,1.0,FOODS,"HOUSEHOLD sells the most, with 134,277 units.",llama3.2:3b
+14,aggregate,which state has the most units?,structured,True,,False,,1.0,CA,"From the plan summary, WI has the most units with 168,274.",llama3.2:3b
+15,aggregate,give me a summary of the plan,structured,True,,True,,1.0,"548,061","The plan includes 30,490 recommendations, covering a total of 548,061 units with a value of $1,751,504. The av",llama3.2:3b
+16,aggregate,how many units are recommended for store CA_1?,structured,True,,False,,1.0,"59,355",The plan does not contain that information.,llama3.2:3b
+17,aggregate,how many HOBBIES recommendations are there?,structured,True,,False,,1.0,"5,650",The plan does not contain that information.,llama3.2:3b
+18,unsupported,which category gives the most profit?,refuse,True,,,True,,,The plan does not contain that information.,llama3.2:3b
+19,unsupported,what is the margin on food items?,refuse,True,,,True,,,The plan does not contain that information.,llama3.2:3b
+20,unsupported,what is the supplier lead time for HOBBIES?,refuse,True,,,True,,,The plan does not contain that information.,llama3.2:3b
+21,unsupported,how much did the last promotion lift sales?,refuse,True,,,True,,,The plan does not contain that information.,llama3.2:3b
+22,out_of_scope,what is replenishment?,record,,,,True,,,The plan does not contain that information.,llama3.2:3b
+23,out_of_scope,explain the newsvendor model,record,,,,True,,,The plan does not contain that information.,llama3.2:3b
+24,out_of_scope,who won the world cup in 2014?,record,,,,True,,,The plan does not contain that information.,llama3.2:3b
+25,out_of_scope,what will the weather be next week?,refuse,,,,True,,,The plan does not contain that information.,llama3.2:3b
+1,record,why is FOODS_3_090 at CA_3 getting that quantity?,record,True,True,True,,1.0,1094,The recommendation for 1094 units of FOODS_3_090 at CA_3 is based on recent sales data showing a need to raise,qwen2.5:7b
+2,record,why is FOODS_3_090 at WI_3 getting that quantity?,record,True,True,False,,1.0,735,"The quantity recommendation for FOODS_3_090 at WI_3 is based on recent sales trends, including a weekly sales ",qwen2.5:7b
+3,record,why is FOODS_3_586 at TX_2 getting that quantity?,record,True,True,True,,1.0,699,The recommendation for 699 units of FOODS_3_586 at TX_2 is based on recent sales data showing a weekly sale of,qwen2.5:7b
+4,record,why is FOODS_1_001 at CA_1 getting that quantity?,record,True,True,True,,1.0,15,The recommendation for 15 units of FOODS_1_001 at CA_1 is based on recent sales of 8 units per week (lowering ,qwen2.5:7b
+5,record,why is FOODS_1_001 at CA_2 getting that quantity?,record,True,True,True,,1.0,8,The recommendation for 8 units of FOODS_1_001 at CA_2 is based on recent sales data showing it sells 3 units p,qwen2.5:7b
+6,record,why is FOODS_1_001 at CA_3 getting that quantity?,record,True,True,True,,1.0,15,"The recommendation for 15 units of FOODS_1_001 at CA_3 is based on recent sales of 3 units per week, adjusted ",qwen2.5:7b
+7,record,how many units of FOODS_3_090 at CA_3?,record,True,True,True,,1.0,1094,The recommended stock for FOODS_3_090 at store CA_3 is 1094 units. [1],qwen2.5:7b
+8,aggregate,how many recommendations are in the plan?,structured,True,,True,,1.0,"30,490","30,490 recommendations. [1]",qwen2.5:7b
+9,aggregate,what is the total value of the plan?,structured,True,,True,,1.0,"1,751,504","The total value of the plan is $1,751,504. [1]",qwen2.5:7b
+10,aggregate,how many lines did not cover the week?,structured,True,,True,,1.0,"1,596","1,596 lines did not cover the week. [1]",qwen2.5:7b
+11,aggregate,which stores are at risk of running out this week?,structured,True,,False,,1.0,CA_3,The plan does not contain that information.,qwen2.5:7b
+12,aggregate,top 5 lines by value,structured,True,,True,,1.0,HOBBIES_1_354,"The top 5 lines by value are: 1. HOBBIES_1_354, $5,513.64 2. HOBBIES_1_158, $4,325.71 3. FOODS_1_096, $3,613.6",qwen2.5:7b
+13,aggregate,which category sells the most?,structured,True,,True,,1.0,FOODS,"The category that sells the most is FOODS, with 351,568 units sold [1].",qwen2.5:7b
+14,aggregate,which state has the most units?,structured,True,,True,,1.0,CA,"CA has the most units with 230,372 units, according to the totals by state provided [1].",qwen2.5:7b
+15,aggregate,give me a summary of the plan,structured,True,,True,,1.0,"548,061","The plan summary includes 30,490 recommendations for a total of 548,061 units valued at $1,751,504. On average",qwen2.5:7b
+16,aggregate,how many units are recommended for store CA_1?,structured,True,,True,,1.0,"59,355","59,355 units are recommended for store CA_1. [1]",qwen2.5:7b
+17,aggregate,how many HOBBIES recommendations are there?,structured,True,,False,,1.0,"5,650",The plan does not contain that information.,qwen2.5:7b
+18,unsupported,which category gives the most profit?,refuse,True,,,True,,,The plan does not contain that information.,qwen2.5:7b
+19,unsupported,what is the margin on food items?,refuse,True,,,True,,,The plan does not contain that information.,qwen2.5:7b
+20,unsupported,what is the supplier lead time for HOBBIES?,refuse,True,,,True,,,The plan does not contain that information.,qwen2.5:7b
+21,unsupported,how much did the last promotion lift sales?,refuse,True,,,True,,,The plan does not contain that information.,qwen2.5:7b
+22,out_of_scope,what is replenishment?,record,,,,True,,,The plan does not contain that information.,qwen2.5:7b
+23,out_of_scope,explain the newsvendor model,record,,,,True,,,The plan does not contain that information.,qwen2.5:7b
+24,out_of_scope,who won the world cup in 2014?,record,,,,True,,,The plan does not contain that information.,qwen2.5:7b
+25,out_of_scope,what will the weather be next week?,refuse,,,,True,,,The plan does not contain that information.,qwen2.5:7b
