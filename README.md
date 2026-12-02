@@ -1,5 +1,4 @@
 # StockIQ: Forecasting and Inventory Planning for Retail
-
 An end-to-end pipeline that forecasts weekly demand, turns the forecast into order quantities, and tests which ordering policy costs least. It also has a small assistant that explains why each order quantity was chosen.
 
 Built on the M5 Walmart dataset (3 categories: Foods, Hobbies, Household, across stores in CA, TX and WI). MSc Data Science dissertation project at Middlesex University.
