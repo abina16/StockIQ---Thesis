@@ -43,7 +43,7 @@ Planners order stock on Monday and it has to last until the next delivery. Order
 
 1. Download the M5 files from Kaggle (M5 Forecasting - Accuracy) into `data/raw/`:
    `sales_train_evaluation.csv`, `calendar.csv`, `sell_prices.csv`
-2. Install the requirements: `pip install -r requirements.txt` [TODO: add this file]
+2. Install the requirements: `pip install -r requirements.txt` 
 3. Run the pipeline:
    ```
    python run.py --list      # see what will run
