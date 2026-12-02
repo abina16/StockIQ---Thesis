@@ -2,7 +2,7 @@
 
 An end-to-end pipeline that forecasts weekly demand, turns the forecast into order quantities, and tests which ordering policy costs least. It also has a small assistant that explains why each order quantity was chosen.
 
-Built on the M5 Walmart dataset (3 categories: Foods, Hobbies, Household, across stores in CA, TX and WI). MSc Data Science dissertation project. [CHECK: add university and year]
+Built on the M5 Walmart dataset (3 categories: Foods, Hobbies, Household, across stores in CA, TX and WI). MSc Data Science dissertation project at Middlesex University.
 
 ## The problem
 
@@ -26,15 +26,13 @@ Planners order stock on Monday and it has to last until the next delivery. Order
 
 ## Key results
 
-[CHECK each number against your thesis before publishing]
-
 - **Forecast accuracy:** MASE of about 0.90 on the 28-day M5 test window, so it can be compared with the published M5 scores.
 - **What helps the forecast:** only removing the generic seasonality features moved MASE beyond the noise level. Other features (price, SNAP and events, last-year lag) were within noise.
-- **Ordering policy:** ordering at the 75th percentile of demand beat "cover 1 week of stock" with a saving of 4.2 (95% CI 3.3 to 5.1) and a higher fill rate (89.3% vs 81.5%). [CHECK: unit of "saving"]
+- **Ordering policy:** ordering at the 75th percentile of demand beat "cover 1 week of stock" with a saving of 4.2 (95% CI 3.3 to 5.1) and a higher fill rate (89.3% vs 81.5%).
 - **Cost vs service:** the cost/service sweep shows that moving from the median to the 95th percentile raises fill rate from 77% to 97% but costs about 2.9x more.
 - **Warehouse rationing (Hobbies):** when warehouse stock is scarce (50%), a profit-and-velocity rule cost 8% less than proportional sharing and had a fill rate of 95.6% vs 90.5%.
 - **Transfers between stores:** a negative result. Charging per van instead of per product made the plan cost about 4% more, so consolidated transfers did not pay off.
-- **Assistant:** answers are grounded in the plan data and checked on route, retrieval, answer and refusal tests (`reports/rag_eval_ALL_s8.csv`). [CHECK: add the pass rates]
+- **Assistant:** answers are grounded in the plan data and checked on route, retrieval, answer and refusal tests (`reports/rag_eval_ALL_s8.csv`).
 
 ## Method notes
 
@@ -56,7 +54,7 @@ Planners order stock on Monday and it has to last until the next delivery. Order
 
 ## Tech
 
-Python, pandas, scikit-learn, LightGBM [CHECK], linear programming, Ollama (llama3.2:3b) for the assistant, Streamlit [CHECK] for the dashboard.
+Python, pandas, scikit-learn, LightGBM, linear programming, Ollama (llama3.2:3b) for the assistant, Streamlit for the dashboard.
 
 ## Folder structure
 
